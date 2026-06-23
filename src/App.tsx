@@ -367,7 +367,7 @@ function App() {
               <p className="panel-label">Nutrition target</p>
               <h2>Macro composition</h2>
             </div>
-            <div style={{ display: "flex", gap: 8, alignItems: "center" }}>
+            <div className="device-select-wrap">
               <select
                 className="device-select"
                 value={selectedDeviceId ?? ""}
@@ -469,10 +469,7 @@ function App() {
           </div>
 
           {loadError ? (
-            <div
-              className="summary-item summary-item--warn"
-              style={{ marginBottom: 14 }}
-            >
+            <div className="summary-item summary-item--warn sync-notice">
               <strong>Supabase sync notice</strong>
               <p>{loadError}</p>
             </div>
