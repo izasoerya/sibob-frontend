@@ -504,7 +504,7 @@ function App() {
           </div>
 
           <div className="summary-list">
-            {sensorStatus ? (
+            {/* {sensorStatus ? (
               <div className="summary-item summary-item--warn">
                 <strong>Sensor status</strong>
                 <p>{sensorStatus}</p>
@@ -520,7 +520,7 @@ function App() {
                     : "The latest sensor row does not report a warning status."}
                 </p>
               </div>
-            )}
+            )} */}
 
             <div className="summary-item">
               <span>Device</span>
